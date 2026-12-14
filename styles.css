@@ -33,8 +33,7 @@ img { max-width: 100%; display: block; }
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
-.nav-brand { font-weight: 800; text-decoration: none; letter-spacing: 1px; color: var(--accent); }
-.nav-links { display: flex; gap: 22px; }
+.nav-links { display: flex; gap: 22px; margin-left: auto; }
 .nav-links a { text-decoration: none; color: var(--muted); font-size: 14px; }
 .nav-links a:hover { color: var(--text); }
 .nav-toggle {
@@ -44,6 +43,7 @@ img { max-width: 100%; display: block; }
 
 /* HERO */
 .hero { padding: 96px 0 72px; background: radial-gradient(circle at 80% 0%, rgba(255,90,31,0.18), transparent 50%); }
+.name { font-size: clamp(36px, 5vw, 56px); font-weight: 800; color: #fff; letter-spacing: -0.5px; margin-bottom: 14px; }
 .eyebrow { color: var(--accent-2); font-size: 14px; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; }
 .hero h1 { font-size: clamp(40px, 6vw, 72px); line-height: 1.05; font-weight: 800; margin: 18px 0 22px; letter-spacing: -1.5px; }
 .lede { font-size: 19px; color: var(--muted); max-width: 680px; }
@@ -135,7 +135,7 @@ img { max-width: 100%; display: block; }
   .project.reverse .project-media { order: 0; }
 }
 @media (max-width: 720px) {
-  .nav-toggle { display: block; }
+  .nav-toggle { display: block; margin-left: auto; }
   .nav-links {
     display: none; position: absolute; top: 100%; left: 0; right: 0;
     flex-direction: column; gap: 0; background: var(--bg-2); border-bottom: 1px solid var(--line);
