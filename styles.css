@@ -46,6 +46,9 @@ img { max-width: 100%; display: block; }
 .name { font-size: clamp(36px, 5vw, 56px); font-weight: 800; color: #fff; letter-spacing: -0.5px; margin-bottom: 14px; }
 .eyebrow { color: var(--accent-2); font-size: 14px; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; }
 .hero h1 { font-size: clamp(40px, 6vw, 72px); line-height: 1.05; font-weight: 800; margin: 18px 0 22px; letter-spacing: -1.5px; }
+.edu-badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+.edu-badge { font-size: 13px; padding: 6px 14px; border: 1px solid var(--accent-2); border-radius: 999px; color: var(--text); }
+.edu-badge strong { color: var(--accent-2); margin-right: 6px; }
 .lede { font-size: 19px; color: var(--muted); max-width: 680px; }
 .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 48px 0 36px; }
 .metric { background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }

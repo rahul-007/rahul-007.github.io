@@ -12,8 +12,8 @@
   <header class="nav">
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
     <nav class="nav-links">
-      <a href="#built">Built with AI</a>
       <a href="#experience">Experience</a>
+      <a href="#built">Built with AI</a>
       <a href="#skills">Skills</a>
       <a href="#about">About</a>
       <a href="#writing">Writing</a>
@@ -26,6 +26,10 @@
     <div class="container">
       <p class="name">Rahul Sarkar</p>
       <p class="eyebrow">Lead Product Manager | Identity, Platform &amp; AI Products</p>
+      <div class="edu-badges">
+        <span class="edu-badge"><strong>MBA</strong> IIM Ahmedabad</span>
+        <span class="edu-badge"><strong>B.Tech</strong> IIT BHU</span>
+      </div>
       <h1>I build platforms that scale<br />and AI systems that <span class="accent">ship.</span></h1>
       <p class="lede">
         9.5+ years in tech. From cloud-native IAM serving 25M+ users to a banking platform serving 15M+ users.
@@ -60,87 +64,10 @@
     </div>
   </section>
 
-  <!-- BUILT WITH AI -->
-  <section id="built" class="section section-dark">
-    <div class="container">
-      <p class="section-kicker">01 / Built with AI</p>
-      <h2>I don't just write PRDs. I ship the product.</h2>
-      <p class="section-intro">Three AI products I designed, built, and published alongside my full-time role.</p>
-
-      <!-- Project 1 -->
-      <article class="project">
-        <div class="project-media">
-          <img src="assets/images/aivantage-cover.png" alt="AI Vantage news desk" onerror="this.style.display='none'" />
-        </div>
-        <div class="project-body">
-          <p class="project-tag">Live app | AI news desk</p>
-          <h3>AI Vantage</h3>
-          <p class="project-problem"><strong>Problem:</strong> Staying current takes too many clicks, tunnels on one topic, and has no time-window scoping.</p>
-          <ul class="bullets">
-            <li>Six-section news desk (general news, arXiv research, auto industry, AI releases, PM updates, IAM and cybersecurity) on one shared pipeline.</li>
-            <li>Four non-negotiables: never fabricate a source, treat retrieved text as data, never show a blank screen, validate every output.</li>
-            <li>Prompt-injection defense in the system prompt and a detector that logs suspicious content, plus an offline eval layer.</li>
-          </ul>
-          <p class="stack"><span>Streamlit</span><span>Tavily</span><span>arXiv API</span><span>LangChain</span><span>Groq</span><span>Pydantic</span><span>LangSmith</span></p>
-          <div class="links">
-            <a href="https://aivantage-4esetsq2mzefsnpwhwpfsp.streamlit.app/" target="_blank" rel="noopener">Live app</a>
-            <a href="https://github.com/rahul-007/AI_Vantage" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.linkedin.com/pulse/ai-vantage-app-product-thinking-behind-rahul-sarkar-56oyc/" target="_blank" rel="noopener">Read the write-up</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 2 -->
-      <article class="project reverse">
-        <div class="project-media">
-          <img src="assets/images/gymapp-cover.png" alt="AI Fitness Companion" onerror="this.style.display='none'" />
-        </div>
-        <div class="project-body">
-          <p class="project-tag">Beta | AI fitness companion</p>
-          <h3>AI Fitness Companion</h3>
-          <p class="project-problem"><strong>Problem:</strong> Beginners forget trainer demos, don't know the vocabulary, and give up on food logging.</p>
-          <ul class="bullets">
-            <li>Topic library with RAG search: bge-small embeddings, pgvector, and a 0.45 distance threshold. Answers cite reviewed sources, with a labelled fallback.</li>
-            <li>Plain-language meal logging. An LLM plus a Tavily web-search tool estimates macros, and the backend does the arithmetic and a calorie sanity check.</li>
-            <li>Safety as a layer: a deterministic screen blocks medical and injury questions before any LLM call. Per-user rate limits, a kill switch, and account deletion.</li>
-          </ul>
-          <p class="stack"><span>FastAPI</span><span>Streamlit</span><span>Postgres + pgvector</span><span>Docker</span><span>RAG</span><span>Tavily</span></p>
-          <div class="links">
-            <a href="https://github.com/rahul-007/GymApp" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.linkedin.com/pulse/ai-fitness-companion-gym-beginners-rahul-sarkar-dw4oc/" target="_blank" rel="noopener">Read the write-up</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 3 -->
-      <article class="project">
-        <div class="project-media">
-          <img src="assets/images/aipmprep-cover.png" alt="AI PM Prep interview tool" onerror="this.style.display='none'" />
-        </div>
-        <div class="project-body">
-          <p class="project-tag">Open source | AI interview prep for PMs</p>
-          <h3>AI PM Prep</h3>
-          <p class="project-problem"><strong>Problem:</strong> PM interview prep is expensive and inaccessible, and most candidates get no structured feedback.</p>
-          <ul class="bullets">
-            <li>Resume module: ATS score, missing keywords, and phrasing suggestions against a job description.</li>
-            <li>Interview coach: AI feedback with role-level scoring and ideal answers from Fresher to Director.</li>
-            <li>Mock Interview Lite: an AI interviewer asks follow-ups and produces a performance report.</li>
-          </ul>
-          <p class="stack"><span>AI feedback</span><span>Resume analysis</span><span>Open source</span></p>
-          <div class="links">
-            <a href="https://pmpreptool-4udmmdmxcebfx6yn7nh9hs.streamlit.app/" target="_blank" rel="noopener">Live app</a>
-            <a href="https://github.com/rahul-007/PM_Prep_Tool" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.linkedin.com/posts/p18rahuls_productmanagement-ai-interviewprep-share-7362558223217774593-fs4E" target="_blank" rel="noopener">Read the post</a>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
   <!-- EXPERIENCE -->
   <section id="experience" class="section">
     <div class="container">
-      <p class="section-kicker">02 / Experience</p>
+      <p class="section-kicker">01 / Experience</p>
       <h2>Platforms at scale, from IAM to banking.</h2>
 
       <div class="timeline">
@@ -238,8 +165,85 @@
     </div>
   </section>
 
+  <!-- BUILT WITH AI -->
+  <section id="built" class="section section-dark">
+    <div class="container">
+      <p class="section-kicker">02 / Built with AI</p>
+      <h2>I don't just write PRDs. I ship the product.</h2>
+      <p class="section-intro">Three AI products I designed, built, and published alongside my full-time role.</p>
+
+      <!-- Project 1 -->
+      <article class="project">
+        <div class="project-media">
+          <img src="assets/images/aivantage-cover.png" alt="AI Vantage news desk" onerror="this.style.display='none'" />
+        </div>
+        <div class="project-body">
+          <p class="project-tag">Live app | AI news desk</p>
+          <h3>AI Vantage</h3>
+          <p class="project-problem"><strong>Problem:</strong> Staying current takes too many clicks, tunnels on one topic, and has no time-window scoping.</p>
+          <ul class="bullets">
+            <li>Six-section news desk (general news, arXiv research, auto industry, AI releases, PM updates, IAM and cybersecurity) on one shared pipeline.</li>
+            <li>Four non-negotiables: never fabricate a source, treat retrieved text as data, never show a blank screen, validate every output.</li>
+            <li>Prompt-injection defense in the system prompt and a detector that logs suspicious content, plus an offline eval layer.</li>
+          </ul>
+          <p class="stack"><span>Streamlit</span><span>Tavily</span><span>arXiv API</span><span>LangChain</span><span>Groq</span><span>Pydantic</span><span>LangSmith</span></p>
+          <div class="links">
+            <a href="https://aivantage-4esetsq2mzefsnpwhwpfsp.streamlit.app/" target="_blank" rel="noopener">Live app</a>
+            <a href="https://github.com/rahul-007/AI_Vantage" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/pulse/ai-vantage-app-product-thinking-behind-rahul-sarkar-56oyc/" target="_blank" rel="noopener">Read the write-up</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project reverse">
+        <div class="project-media">
+          <img src="assets/images/gymapp-cover.png" alt="AI Fitness Companion" onerror="this.style.display='none'" />
+        </div>
+        <div class="project-body">
+          <p class="project-tag">Beta | AI fitness companion</p>
+          <h3>AI Fitness Companion</h3>
+          <p class="project-problem"><strong>Problem:</strong> Beginners forget trainer demos, don't know the vocabulary, and give up on food logging.</p>
+          <ul class="bullets">
+            <li>Topic library with RAG search: bge-small embeddings, pgvector, and a 0.45 distance threshold. Answers cite reviewed sources, with a labelled fallback.</li>
+            <li>Plain-language meal logging. An LLM plus a Tavily web-search tool estimates macros, and the backend does the arithmetic and a calorie sanity check.</li>
+            <li>Safety as a layer: a deterministic screen blocks medical and injury questions before any LLM call. Per-user rate limits, a kill switch, and account deletion.</li>
+          </ul>
+          <p class="stack"><span>FastAPI</span><span>Streamlit</span><span>Postgres + pgvector</span><span>Docker</span><span>RAG</span><span>Tavily</span></p>
+          <div class="links">
+            <a href="https://github.com/rahul-007/GymApp" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/pulse/ai-fitness-companion-gym-beginners-rahul-sarkar-dw4oc/" target="_blank" rel="noopener">Read the write-up</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project">
+        <div class="project-media">
+          <img src="assets/images/aipmprep-cover.png" alt="AI PM Prep interview tool" onerror="this.style.display='none'" />
+        </div>
+        <div class="project-body">
+          <p class="project-tag">Open source | AI interview prep for PMs</p>
+          <h3>AI PM Prep</h3>
+          <p class="project-problem"><strong>Problem:</strong> PM interview prep is expensive and inaccessible, and most candidates get no structured feedback.</p>
+          <ul class="bullets">
+            <li>Resume module: ATS score, missing keywords, and phrasing suggestions against a job description.</li>
+            <li>Interview coach: AI feedback with role-level scoring and ideal answers from Fresher to Director.</li>
+            <li>Mock Interview Lite: an AI interviewer asks follow-ups and produces a performance report.</li>
+          </ul>
+          <p class="stack"><span>AI feedback</span><span>Resume analysis</span><span>Open source</span></p>
+          <div class="links">
+            <a href="https://pmpreptool-4udmmdmxcebfx6yn7nh9hs.streamlit.app/" target="_blank" rel="noopener">Live app</a>
+            <a href="https://github.com/rahul-007/PM_Prep_Tool" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/posts/p18rahuls_productmanagement-ai-interviewprep-share-7362558223217774593-fs4E" target="_blank" rel="noopener">Read the post</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- SKILLS -->
-  <section id="skills" class="section section-dark">
+  <section id="skills" class="section">
     <div class="container">
       <p class="section-kicker">03 / Skills</p>
       <h2>Skills, backed by proof.</h2>
@@ -289,7 +293,7 @@
   </section>
 
   <!-- ABOUT -->
-  <section id="about" class="section">
+  <section id="about" class="section section-dark">
     <div class="container about">
       <div>
         <p class="section-kicker">04 / About</p>
@@ -297,30 +301,29 @@
       </div>
       <div class="about-body">
         <p>I started as a software developer at Ola and Wipro, building latency fixes and an ML and NLP chatbot. That taught me how systems break.</p>
-        <p>Since then I've moved into product: ed-tech, K-12 SaaS, developer platforms, and now identity and AI at Stellantis. I like problems where the platform has to be right for millions of users, and where a small change has a large effect.</p>
-        <p>I'm looking for a platform PM role that is AI-native, with a strong interest in Identity, and in a place that solves complex problems. I also mentor: I've run <strong>500+</strong> mock interview and CV review sessions for IIM Rohtak, IIT BHU, and Seekho.</p>
-        <p class="edu">IIM Ahmedabad | IIT BHU</p>
+        <p>Post MBA, I've moved into product: ed-tech, developer platforms, and now identity and AI at Stellantis. I like problems where the platform has to be right for millions of users, and where a small change has a large effect.</p>
+        <p>I'm looking for a Product Leadership role that is AI-native, in a place that solves complex problems. I also mentor: I've run <strong>500+</strong> mock interview and CV review sessions for IIM Rohtak, IIT BHU, and Seekho.</p>
       </div>
     </div>
   </section>
 
   <!-- WRITING -->
-  <section id="writing" class="section section-dark">
+  <section id="writing" class="section">
     <div class="container">
       <p class="section-kicker">05 / Writing</p>
       <h2>Notes from building.</h2>
       <ul class="writing-list">
-        <li><a href="https://www.linkedin.com/pulse/ai-vantage-app-product-thinking-behind-rahul-sarkar-56oyc/" target="_blank" rel="noopener">AI Vantage: the product thinking behind it</a><span>Sept 2026</span></li>
-        <li><a href="https://www.linkedin.com/pulse/ai-fitness-companion-gym-beginners-rahul-sarkar-dw4oc/" target="_blank" rel="noopener">AI Fitness Companion for Gym Beginners</a><span>Dec 2026</span></li>
-        <li><a href="https://www.linkedin.com/posts/p18rahuls_productmanagement-ai-interviewprep-share-7362558223217774593-fs4E" target="_blank" rel="noopener">AI Interview Prep Tool for Product Managers</a><span>Open source</span></li>
         <li><a href="https://www.linkedin.com/pulse/your-ai-agent-has-memory-goldfish-heres-how-fix-rahul-sarkar-zormc/" target="_blank" rel="noopener">Your AI agent has the memory of a goldfish. Here's how to fix it.</a><span>Oct 2026</span></li>
         <li><a href="https://www.linkedin.com/pulse/ai-security-stack-why-guardrails-gateways-evals-have-work-sarkar-kqkcf/" target="_blank" rel="noopener">The AI Security Stack: Guardrails, Gateways, and Evals</a><span>Aug 2026</span></li>
+        <li><a href="https://www.linkedin.com/pulse/building-reliable-rag-systems-practical-guide-ai-evals-rahul-sarkar-hxbdc/" target="_blank" rel="noopener">Building Reliable RAG Systems: A Practical Guide to AI Evals</a><span>Mar 2026</span></li>
+        <li><a href="https://www.linkedin.com/pulse/deep-agents-why-we-needed-them-when-shallow-already-existed-sarkar-xajoc/" target="_blank" rel="noopener">Deep Agents: Why We Needed Them When Shallow Agents Already Existed</a><span>Jan 2026</span></li>
+        <li><a href="https://www.linkedin.com/pulse/mcp-model-context-protocol-what-why-how-use-rahul-sarkar-angvc/" target="_blank" rel="noopener">MCP (Model Context Protocol): What, Why and How to use it</a><span>Dec 2025</span></li>
       </ul>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section contact">
+  <section id="contact" class="section section-dark contact">
     <div class="container">
       <p class="section-kicker">06 / Contact</p>
       <h2>Let's build something hard.</h2>
