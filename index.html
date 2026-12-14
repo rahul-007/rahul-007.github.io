@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Sarkar | Lead Product Manager | Platforms, Identity & AI</title>
+  <meta name="description" content="Rahul Sarkar, Lead Product Manager building platforms and AI products. 25M+ IAM users, AI-native builder, Identity focus." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#top" class="nav-brand">RS</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    <nav class="nav-links">
+      <a href="#built">Built with AI</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#writing">Writing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" class="hero">
+    <div class="container">
+      <p class="eyebrow">Lead Product Manager | Identity, Platform &amp; AI Products</p>
+      <h1>I build platforms that scale<br />and AI systems that <span class="accent">ship.</span></h1>
+      <p class="lede">
+        9.5+ years in tech. From cloud-native IAM serving 25M+ users to a banking platform serving 15M+ users.
+        AI-native, Identity-focused, and drawn to hard problems.
+      </p>
+
+      <div class="metrics">
+        <div class="metric">
+          <span class="metric-value">25M+</span>
+          <span class="metric-label">users on the IAM platform</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">80%</span>
+          <span class="metric-label">faster root-cause analysis with Agentic AI</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">70%</span>
+          <span class="metric-label">onboarding conversion lift</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">99.99%</span>
+          <span class="metric-label">availability after platform modernization</span>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="assets/resume/Rahul-Sarkar-Resume.pdf" download>Download Resume</a>
+        <a class="btn" href="https://www.linkedin.com/in/p18rahuls/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/rahul-007" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:p18rahuls@iima.ac.in">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILT WITH AI -->
+  <section id="built" class="section section-dark">
+    <div class="container">
+      <p class="section-kicker">01 / Built with AI</p>
+      <h2>I don't just write PRDs. I ship the product.</h2>
+      <p class="section-intro">Three AI products I designed, built, and published alongside my full-time role.</p>
+
+      <!-- Project 1 -->
+      <article class="project">
+        <div class="project-media">
+          <img src="assets/images/aivantage-cover.png" alt="AI Vantage news desk" onerror="this.style.display='none'" />
+        </div>
+        <div class="project-body">
+          <p class="project-tag">Live app | AI news desk</p>
+          <h3>AI Vantage</h3>
+          <p class="project-problem"><strong>Problem:</strong> Staying current takes too many clicks, tunnels on one topic, and has no time-window scoping.</p>
+          <ul class="bullets">
+            <li>Six-section news desk (general news, arXiv research, auto industry, AI releases, PM updates, IAM and cybersecurity) on one shared pipeline.</li>
+            <li>Four non-negotiables: never fabricate a source, treat retrieved text as data, never show a blank screen, validate every output.</li>
+            <li>Prompt-injection defense in the system prompt and a detector that logs suspicious content, plus an offline eval layer.</li>
+          </ul>
+          <p class="stack"><span>Streamlit</span><span>Tavily</span><span>arXiv API</span><span>LangChain</span><span>Groq</span><span>Pydantic</span><span>LangSmith</span></p>
+          <div class="links">
+            <a href="https://aivantage-4esetsq2mzefsnpwhwpfsp.streamlit.app/" target="_blank" rel="noopener">Live app</a>
+            <a href="https://github.com/rahul-007/AI_Vantage" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/pulse/ai-vantage-app-product-thinking-behind-rahul-sarkar-56oyc/" target="_blank" rel="noopener">Read the write-up</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project reverse">
+        <div class="project-media">
+          <img src="assets/images/gymapp-cover.png" alt="AI Fitness Companion" onerror="this.style.display='none'" />
+        </div>
+        <div class="project-body">
+          <p class="project-tag">Beta | AI fitness companion</p>
+          <h3>AI Fitness Companion</h3>
+          <p class="project-problem"><strong>Problem:</strong> Beginners forget trainer demos, don't know the vocabulary, and give up on food logging.</p>
+          <ul class="bullets">
+            <li>Topic library with RAG search: bge-small embeddings, pgvector, and a 0.45 distance threshold. Answers cite reviewed sources, with a labelled fallback.</li>
+            <li>Plain-language meal logging. An LLM plus a Tavily web-search tool estimates macros, and the backend does the arithmetic and a calorie sanity check.</li>
+            <li>Safety as a layer: a deterministic screen blocks medical and injury questions before any LLM call. Per-user rate limits, a kill switch, and account deletion.</li>
+          </ul>
+          <p class="stack"><span>FastAPI</span><span>Streamlit</span><span>Postgres + pgvector</span><span>Docker</span><span>RAG</span><span>Tavily</span></p>
+          <div class="links">
+            <a href="https://github.com/rahul-007/GymApp" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/pulse/ai-fitness-companion-gym-beginners-rahul-sarkar-dw4oc/" target="_blank" rel="noopener">Read the write-up</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project">
+        <div class="project-media">
+          <img src="assets/images/aipmprep-cover.png" alt="AI PM Prep interview tool" onerror="this.style.display='none'" />
+        </div>
+        <div class="project-body">
+          <p class="project-tag">Open source | AI interview prep for PMs</p>
+          <h3>AI PM Prep</h3>
+          <p class="project-problem"><strong>Problem:</strong> PM interview prep is expensive and inaccessible, and most candidates get no structured feedback.</p>
+          <ul class="bullets">
+            <li>Resume module: ATS score, missing keywords, and phrasing suggestions against a job description.</li>
+            <li>Interview coach: AI feedback with role-level scoring and ideal answers from Fresher to Director.</li>
+            <li>Mock Interview Lite: an AI interviewer asks follow-ups and produces a performance report.</li>
+          </ul>
+          <p class="stack"><span>AI feedback</span><span>Resume analysis</span><span>Open source</span></p>
+          <div class="links">
+            <a href="https://pmpreptool-4udmmdmxcebfx6yn7nh9hs.streamlit.app/" target="_blank" rel="noopener">Live app</a>
+            <a href="https://github.com/rahul-007/PM_Prep_Tool" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/posts/p18rahuls_productmanagement-ai-interviewprep-share-7362558223217774593-fs4E" target="_blank" rel="noopener">Read the post</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <p class="section-kicker">02 / Experience</p>
+      <h2>Platforms at scale, from IAM to banking.</h2>
+
+      <div class="timeline">
+
+        <div class="role">
+          <div class="role-head">
+            <h3>Lead Product Manager <span class="company">, Stellantis</span></h3>
+            <span class="dates">Sept 2024 to Present | Bengaluru</span>
+          </div>
+          <p class="role-desc">Owns strategy and execution of the IAM platform across EMEA, NA, and IAP for a global automaker with 14 brands.</p>
+          <ul class="bullets">
+            <li>Owns the IAM platform serving <strong>25M+ users</strong> and <strong>60M+ daily API requests</strong>.</li>
+            <li>Launched an Agentic AI product that analyzes logs, identifies root causes, and proposes code fixes with human approval. <strong>80%</strong> less root-cause analysis time and <strong>75+</strong> man-hours saved per week.</li>
+            <li>Redesigned onboarding UX, lifting conversion by <strong>70%</strong>.</li>
+            <li>Launched OTP login, MFA, and SSO, plus KPI dashboards and proactive alerts. Cut MTTR from <strong>1 to 2 days to under 2 hours</strong>.</li>
+            <li>Retired an end-of-life on-prem database, saving <strong>&euro;1.8M+ per year</strong>. Merged legacy consent systems into one platform for global privacy compliance, saving <strong>&euro;200K+ per year</strong>.</li>
+            <li>Modernized the identity platform: <strong>3x scale</strong>, <strong>99.99% availability</strong>, <strong>100% global compliance</strong>, and p95 latency under <strong>100ms</strong>.</li>
+            <li>Mentored PMs on product craft. Raised Architect and developer productivity by building AI-native products.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>AI Product Builder <span class="company">, Self Projects</span></h3>
+            <span class="dates">Jan 2025 to Present | Bengaluru</span>
+          </div>
+          <p class="role-desc">Building AI-native products alongside my full-time role. See <a href="#built">Built with AI</a>.</p>
+          <ul class="bullets">
+            <li>AI Fitness Companion: LLM plus RAG app for gym beginners, with guidance and macro tracking.</li>
+            <li>AI Vantage: multi-domain AI news platform using Python, LangChain, Tavily, and Groq.</li>
+            <li>AI PM Prep: AI interview prep platform with resume analysis and role-based coaching.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>Product Manager <span class="company">, Prophecy</span></h3>
+            <span class="dates">Nov 2023 to Jul 2024 | Bengaluru</span>
+          </div>
+          <p class="role-desc">AI-powered low-code platform for data engineers. 30+ customers from Fortune 500 companies.</p>
+          <ul class="bullets">
+            <li>Launched a self-serve Data Migration UI. Reduced Customer Success involvement by <strong>60%</strong> and reached <strong>74% CSAT</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>Lead Product Manager <span class="company">, Teachmint</span></h3>
+            <span class="dates">May 2022 to Aug 2023 | Bengaluru</span>
+          </div>
+          <p class="role-desc">SaaS for K-12 schools. 1M+ users in 30+ countries.</p>
+          <ul class="bullets">
+            <li>Led a <strong>20-member</strong> team. Revamped onboarding and cut onboarding drop-off from <strong>75% to 5%</strong>.</li>
+            <li>Took the Admission Management module from 0 to 1. Onboarded <strong>150+ schools</strong> in 2 months with <strong>90% CSAT</strong>.</li>
+            <li>Launched a Similarity Engine using ML and NLP to analyze vendor-submitted LMS questions. <strong>25%</strong> cost reduction.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>Platform Product Manager <span class="company">, Zeta (part of Directi)</span></h3>
+            <span class="dates">Apr 2021 to May 2022 | Bengaluru</span>
+          </div>
+          <p class="role-desc">Cloud-native, API-enabled banking platform. 15M+ users across 35+ financial companies.</p>
+          <ul class="bullets">
+            <li>Earned fast-track promotion to PM L3 for delivering the Developer Portal and enterprise onboarding.</li>
+            <li>Launched the Developer Portal from 0 to 1, reducing Product and Engineering involvement in user onboarding by <strong>90%</strong>.</li>
+            <li>Onboarded <strong>1M+ users</strong> for a leading UK financial enterprise via passwordless, MFA, SSO, OIDC, and RBAC.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>Product Manager <span class="company">, Extramarks Education</span></h3>
+            <span class="dates">May 2020 to Mar 2021 | Noida</span>
+          </div>
+          <p class="role-desc">Managed the Test Preparation segment for K-12 schools and B2C.</p>
+          <ul class="bullets">
+            <li>Launched the Test Preparation app. Led a <strong>15+ member</strong> team to a pilot with <strong>85% CSAT</strong> and <strong>60% 30-day retention</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>Software Developer</h3>
+            <span class="dates">Jul 2015 to Jun 2018 | Bengaluru</span>
+          </div>
+          <ul class="bullets">
+            <li><strong>Ola Cabs</strong> (SDE-1, 2017 to 2018): optimized app latency by <strong>73%</strong>. Led the CRM launch in Australia and the U.K.</li>
+            <li><strong>Wipro Technologies</strong> (SDE-1, 2015 to 2017): built an ML and NLP question-answering chatbot with <strong>90% accuracy</strong> and an entity-extraction module.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <p class="section-kicker">03 / Skills</p>
+      <h2>Skills, backed by proof.</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Agentic AI</h3>
+          <p>Root-cause analysis agent with human approval (80% faster RCA).</p>
+          <a href="#built">See AI Vantage and AI Fitness</a>
+        </div>
+        <div class="skill-card">
+          <h3>RAG and LLM products</h3>
+          <p>Embeddings, pgvector retrieval, grounded answers, LangChain, Groq.</p>
+          <a href="#built">See AI Fitness Companion</a>
+        </div>
+        <div class="skill-card">
+          <h3>Evals and AI safety</h3>
+          <p>Offline evals, prompt-injection defense, output validation, kill switches.</p>
+          <a href="#built">See AI Vantage</a>
+        </div>
+        <div class="skill-card">
+          <h3>Identity: IAM, SSO, MFA, OIDC</h3>
+          <p>OTP login, MFA, SSO, RBAC, passwordless, consent and privacy compliance.</p>
+          <a href="#experience">See Stellantis and Zeta</a>
+        </div>
+        <div class="skill-card">
+          <h3>Platform strategy</h3>
+          <p>Developer portal, API-enabled banking stack, 3x scale modernization.</p>
+          <a href="#experience">See Zeta and Stellantis</a>
+        </div>
+        <div class="skill-card">
+          <h3>0 to 1 execution</h3>
+          <p>Admission Management, Developer Portal, Test Prep app, Data Migration UI.</p>
+          <a href="#experience">See Teachmint and Zeta</a>
+        </div>
+        <div class="skill-card">
+          <h3>Growth and onboarding</h3>
+          <p>Funnel redesign: 70% conversion lift and 75% to 5% drop-off reduction.</p>
+          <a href="#experience">See Stellantis and Teachmint</a>
+        </div>
+        <div class="skill-card">
+          <h3>Engineering roots</h3>
+          <p>SDE-1 at Ola and Wipro. Latency optimization (73%) and ML and NLP systems.</p>
+          <a href="#experience">See Experience</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container about">
+      <div>
+        <p class="section-kicker">04 / About</p>
+        <h2>Engineer first, then product. Now both.</h2>
+      </div>
+      <div class="about-body">
+        <p>I started as a software developer at Ola and Wipro, building latency fixes and an ML and NLP chatbot. That taught me how systems break.</p>
+        <p>Since then I've moved into product: ed-tech, K-12 SaaS, developer platforms, and now identity and AI at Stellantis. I like problems where the platform has to be right for millions of users, and where a small change has a large effect.</p>
+        <p>I'm looking for a platform PM role that is AI-native, with a strong interest in Identity, and in a place that solves complex problems. I also mentor: I've run <strong>500+</strong> mock interview and CV review sessions for IIM Rohtak, IIT BHU, and Seekho.</p>
+        <p class="edu">IIM Ahmedabad | IIT BHU</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WRITING -->
+  <section id="writing" class="section section-dark">
+    <div class="container">
+      <p class="section-kicker">05 / Writing</p>
+      <h2>Notes from building.</h2>
+      <ul class="writing-list">
+        <li><a href="https://www.linkedin.com/pulse/ai-vantage-app-product-thinking-behind-rahul-sarkar-56oyc/" target="_blank" rel="noopener">AI Vantage: the product thinking behind it</a><span>Sept 2026</span></li>
+        <li><a href="https://www.linkedin.com/pulse/ai-fitness-companion-gym-beginners-rahul-sarkar-dw4oc/" target="_blank" rel="noopener">AI Fitness Companion for Gym Beginners</a><span>Dec 2026</span></li>
+        <li><a href="https://www.linkedin.com/posts/p18rahuls_productmanagement-ai-interviewprep-share-7362558223217774593-fs4E" target="_blank" rel="noopener">AI Interview Prep Tool for Product Managers</a><span>Open source</span></li>
+        <li><a href="https://www.linkedin.com/pulse/your-ai-agent-has-memory-goldfish-heres-how-fix-rahul-sarkar-zormc/" target="_blank" rel="noopener">Your AI agent has the memory of a goldfish. Here's how to fix it.</a><span>Oct 2026</span></li>
+        <li><a href="https://www.linkedin.com/pulse/ai-security-stack-why-guardrails-gateways-evals-have-work-sarkar-kqkcf/" target="_blank" rel="noopener">The AI Security Stack: Guardrails, Gateways, and Evals</a><span>Aug 2026</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <p class="section-kicker">06 / Contact</p>
+      <h2>Let's build something hard.</h2>
+      <p class="section-intro">Open to platform PM roles that are AI-native, Identity-focused, or solving complex problems.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:p18rahuls@iima.ac.in">p18rahuls@iima.ac.in</a>
+        <a class="btn" href="tel:+918960226270">+91 8960226270</a>
+        <a class="btn" href="https://www.linkedin.com/in/p18rahuls/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/rahul-007" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="assets/resume/Rahul-Sarkar-Resume.pdf" download>Resume (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span>Rahul Sarkar</span>
+      <span>Built with plain HTML, CSS, and JS on GitHub Pages.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
