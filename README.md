@@ -1,6 +1,6 @@
 # Rahul Sarkar | Portfolio
 
-Personal portfolio site for Rahul Sarkar, Lead Product Manager working on Identity, Platform, and AI products. It covers experience, skills, and three AI projects built alongside the full-time role.
+Personal portfolio site for Rahul Sarkar, Lead Product Manager building AI and platform products. It covers experience, skills, and three AI projects built alongside the full-time role.
 
 Live site: https://rahul-007.github.io
 
